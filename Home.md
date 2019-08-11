@@ -1,6 +1,10 @@
 **HandBrake CLI - Windows Context Menu Batch Encode**
 
-This is a very simple console application written in C#
+This is a very simple console application written in C# that allows batch encoding of videos from accessible from the Windows Shell Context menu on folders:
+
+![Windows Shell Context Menu](http://portfolio.jb-net.co.uk/shared/ContextMenu.png)
+
+![Console Application](http://portfolio.jb-net.co.uk/shared/BatchEncoder.png)
 
 To get you started:
 
