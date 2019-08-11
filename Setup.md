@@ -1,7 +1,5 @@
 **HandBrake CLI - Windows Context Menu Batch Encode**
 
-This is a very simple console application written in C#
-
 To get you started:
 
 1. Download and install HandBrake: [HandBrake UI](https://handbrake.fr/)
