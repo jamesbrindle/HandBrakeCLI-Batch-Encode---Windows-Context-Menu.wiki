@@ -4,7 +4,9 @@ This is a very simple console application written in C# that allows batch encodi
 
 ![Windows Shell Context Menu](http://portfolio.jb-net.co.uk/shared/ContextMenu.png)
 
-![Console Application](http://portfolio.jb-net.co.uk/shared/BatchEncoder.png)
+
+![Console Application](http://portfolio.jb-net.co.uk/shared/BatchEncoder.png) 
+
 
 To get you started:
 
